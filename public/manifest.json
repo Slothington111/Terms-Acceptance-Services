@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "PolicyLens",
+  "version": "0.1.0",
+  "description": "Plain-English privacy policy summaries with red-flag alerts.",
+  "permissions": ["sidePanel", "activeTab", "scripting", "storage"],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "action": { "default_title": "PolicyLens" },
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["content.js"] }
+  ]
+}
