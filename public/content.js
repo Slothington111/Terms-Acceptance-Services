@@ -9,11 +9,11 @@ function looksLikePolicy() {
 }
 
 function showBanner(result) {
-  if (document.getElementById("policylens-banner")) return;
+  if (document.getElementById("TAS-banner")) return;
   const bar = document.createElement("div");
-  bar.id = "policylens-banner";
-  bar.textContent = "PolicyLens: " + result.risk.toUpperCase() + " risk \u2014 " +
-    result.flags.length + " red flag(s) found in this policy. Open PolicyLens for details.   ";
+  bar.id = "TAS-banner";
+  bar.textContent = "TAS: " + result.risk.toUpperCase() + " risk \u2014 " +
+    result.flags.length + " red flag(s) found in this policy. Open TAS for details.   ";
   bar.style.cssText = "position:fixed;top:0;left:0;right:0;z-index:2147483647;padding:10px 16px;" +
     "font:bold 14px system-ui,sans-serif;color:#fff;text-align:center;background:" +
     BANNER_COLORS[result.risk];
