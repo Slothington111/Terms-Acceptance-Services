@@ -30,7 +30,7 @@ const RULES = [
 
 const POINTS = { high: 3, medium: 2, low: 1 };
 
-export function scanPolicy(text) {
+function scanPolicy(text) {
   const sentences = text
     .split(/(?<=[.!?])\s+|\n+/)
     .map((s) => s.trim())
