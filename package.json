@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-  "build": "vite build",
-  "watch": "vite build --watch"
-},
+    "build": "vite build",
+    "watch": "vite build --watch"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Slothington111/Terms-Acceptance-Services.git"
@@ -21,5 +21,8 @@
   "homepage": "https://github.com/Slothington111/Terms-Acceptance-Services#readme",
   "devDependencies": {
     "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0"
   }
 }
