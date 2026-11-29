@@ -54,15 +54,3 @@ document.getElementById("scan").addEventListener("click", async () => {
     status.textContent = "AI unavailable - showing quick scan results.";
   }
 });
-
-const SAMPLE = "We may sell, rent, or otherwise share your personal information with advertisers and data brokers. We use device fingerprinting to track your activity across other websites. Your membership will automatically renew until cancelled. You agree to binding individual arbitration and waive your right to a class action.";
-
-document.getElementById("ai").addEventListener("click", async () => {
-  out.replaceChildren(el("p", "Running AI test..."));
-  try {
-    render(await analyzePolicy(SAMPLE));
-  } catch (e) {
-    out.replaceChildren(el("p", "AI error: " + (e && e.message ? e.message : String(e))));
-    console.error(e);
-  }
-});
